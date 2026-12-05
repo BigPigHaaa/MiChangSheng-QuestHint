@@ -1,0 +1,10 @@
+[
+  {
+    "id": "QuestHint_Refresh",
+    "character": {},
+    "dialog": [
+      "RunLua*questlogic#refresh"
+    ],
+    "option": []
+  }
+]

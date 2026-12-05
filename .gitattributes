@@ -1,0 +1,7 @@
+# Mod 文件按原样保存，不做换行符转换（游戏读取依赖原始字节）
+* -text
+
+# 显式声明二进制
+*.png binary
+*.dll binary
+*.bin binary

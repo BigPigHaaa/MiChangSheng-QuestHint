@@ -1,0 +1,18 @@
+[
+  {
+    "id": "QuestHint_EnterGame",
+    "type": "EnterGame",
+    "condition": "true",
+    "triggerEvent": "QuestHint_Refresh",
+    "default": true,
+    "once": false
+  },
+  {
+    "id": "QuestHint_EnterMapScene",
+    "type": "EnterMapScene",
+    "condition": "true",
+    "triggerEvent": "QuestHint_Refresh",
+    "default": true,
+    "once": false
+  }
+]

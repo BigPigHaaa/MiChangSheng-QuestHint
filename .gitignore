@@ -1,0 +1,13 @@
+# 工坊上传元数据（含 SteamID，不要入库）
+*.bin
+Mod.bin
+workshop/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 日志
+*.log
+LogOutput.log

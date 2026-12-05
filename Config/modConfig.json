@@ -1,0 +1,38 @@
+{
+  "Name": "全支线任务提示",
+  "Author": "BigPigHaaa",
+  "Version": "1.11",
+  "Description": "将 BWIKI 全支线攻略（139 条）接入任务面板的「传闻」Tab：未开始的只显示最近 5 条并标注「即将开始」，已开始标注「进行中」，完成/过期自动隐藏；重要、推荐、唯一道具获取按攻略标注。状态按游戏时间、境界、原版任务进度与唯一道具实时判定，不改动任何原版任务。",
+  "Settings": [
+    {
+      "Type": "Toggle",
+      "Key": "QuestHint_Enable",
+      "Name": "启用全支线任务提示",
+      "Description": "关闭后不再向任务面板注入任何支线提示（不会删除或修改游戏原有任务）",
+      "DefaultValue": true
+    },
+    {
+      "Type": "IntegerSlider",
+      "Key": "QuestHint_SoonLimit",
+      "Name": "「即将开始」显示数量",
+      "Description": "按游戏时间排序，只显示距离当前最近的 N 个未开始支线",
+      "MinValue": 1,
+      "MaxValue": 10,
+      "DefaultValue": 5
+    },
+    {
+      "Type": "Toggle",
+      "Key": "QuestHint_StrictPre",
+      "Name": "严格先决条件",
+      "Description": "开启时，前置支线无法判定为已完成就不显示后续（避免谎报「进行中」）；关闭后只要时间到了就显示，可能在没做前置的情况下提前看到后续",
+      "DefaultValue": true
+    },
+    {
+      "Type": "Toggle",
+      "Key": "QuestHint_GhostArchive",
+      "Name": "无记录支线到期归档",
+      "Description": "约一半支线在游戏里查不到任何进度（纯场景探索、对话剧情等），无法自动判断做完没有。开启后这些条目一跨出本境界就不再提示，避免做完后一直挂着「进行中」；代价是跨越境界后还没做的此类提示也会一并收起（关掉即可全部保留）",
+      "DefaultValue": true
+    }
+  ]
+}
