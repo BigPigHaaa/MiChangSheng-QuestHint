@@ -3,6 +3,9 @@
 Mod.bin
 workshop/
 
+# 打包产物
+dist/
+
 # 系统文件
 Thumbs.db
 desktop.ini
